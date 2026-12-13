@@ -9,9 +9,7 @@
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body data-page="home">
-
 <a class="skip-link" href="#main">Kalo te përmbajtja</a>
-
 <header class="site-header">
   <a class="logo" href="index.html">NOIR<span>GARAGE</span></a>
   <nav class="top-nav" aria-label="Navigimi kryesor">
@@ -22,10 +20,7 @@
     <a href="register.html">Regjistrim</a>
   </nav>
 </header>
-
 <main id="main">
-
-  <!-- foto e hero-s shkon në CSS (.hero), skedari images/hero.jpg -->
   <section class="hero">
     <p class="eyebrow">Lokal mobilistik</p>
     <h1>Më shumë <em>fuqi.</em> Të njëjtën <em>besueshmëri.</em></h1>
@@ -34,6 +29,71 @@
       <button class="btn" type="button" id="open-services" aria-expanded="false" aria-controls="sherbimet">Shiko shërbimet</button>
       <a class="btn btn-ghost" href="shop.html">Shiko produktet</a>
     </div>
+  </section>
+
+  <section id="sherbimet" class="band" hidden>
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Shërbimet</p>
+        <h2>Çfarë bëjmë</h2>
+      </div>
+      <a class="btn btn-ghost" href="services.html">Të gjitha shërbimet</a>
+    </div>
+    <div class="card-list">
+      <article class="service">
+        <h3>Tuning</h3>
+        <p>Remap i ECU-së dhe montim i filtrit sport, intake-it dhe coilover-ëve. Pas punës e provojmë makinën në rrugë.</p>
+      </article>
+      <article class="service">
+        <h3>Diagnozë</h3>
+        <p>Lidhim kompjuterin me makinën, lexojmë kodet e gabimeve dhe të tregojmë saktë çfarë duhet ndërruar para se të shpenzosh para.</p>
+      </article>
+      <article class="service">
+        <h3>Auto-detailing</h3>
+        <p>Pastrim i thellë brenda dhe jashtë, polirim i lyerjes dhe kujdes për ulëset prej lëkure.</p>
+      </article>
+      <article class="service">
+        <h3>Mekanikë</h3>
+        <p>Ndërrim vaji dhe filtrash, frena, pezullim dhe servisi i rregullt. Punojmë me pjesë origjinale ose ato që zgjedh ti.</p>
+      </article>
+      <article class="service">
+        <h3>Folje xhamash</h3>
+        <p>Folje për xhamat anësorë dhe të pasmë, në disa nuanca. Heq nxehtësinë dhe të jep më shumë privatësi.</p>
+      </article>
+      <article class="service">
+        <h3>Folje makinash</h3>
+        <p>Folje me ngjyrë ose mat për gjithë makinën, pa e lyer. Mund të hiqet kur të duash.</p>
+      </article>
+      <article class="service">
+        <h3>PPF dhe ceramic</h3>
+        <p>PPF kundër gërvishtjeve nga guralecat dhe ceramic coating që e mban lyerjen të shndritshme dhe të lehtë për t'u larë.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="galeria">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Galeria</p>
+        <h2>Punët tona</h2>
+      </div>
+    </div>
+    <div class="slider" id="slider" tabindex="0" aria-label="Galeria e punëve, përdor shigjetat">
+      <div class="slider-track" id="track">
+        <figure class="slide"><img src="images/slide-tuning.jpg" alt="Foto e punës: tuning" width="800" height="600" /><figcaption>Tuning</figcaption></figure>
+        <figure class="slide"><img src="images/slide-detailing.jpg" alt="Foto e punës: detailing" width="800" height="600" /><figcaption>Detailing</figcaption></figure>
+        <figure class="slide"><img src="images/slide-folje.jpg" alt="Foto e punës: folje xhamash" width="800" height="600" /><figcaption>Folje xhamash</figcaption></figure>
+      </div>
+    </div>
+    <div class="slider-controls">
+      <button class="arrow" type="button" id="prev" aria-label="Foto e mëparshme">‹</button>
+      <div class="dots" id="dots"></div>
+      <button class="arrow" type="button" id="next" aria-label="Foto tjetër">›</button>
+    </div>
+    <aside class="aside-note">
+      <h3>Një vend për makinën tënde</h3>
+      <p>Tuning, detailing, mekanikë dhe diagnozë, bashkë me pjesë tuning të zgjedhura.</p>
+    </aside>
   </section>
 </main>
 
