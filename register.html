@@ -34,18 +34,21 @@
 
   <section class="band">
     <article class="form-card">
-      <form class="form" id="register-form">
+      <form class="form" id="register-form" novalidate>
         <div class="field">
           <label for="r-name">Emri i plotë</label>
           <input id="r-name" name="name" type="text" autocomplete="name" required />
+          <p class="error" id="re-name"></p>
         </div>
         <div class="field">
           <label for="r-email">Email</label>
           <input id="r-email" name="email" type="email" autocomplete="email" required />
+          <p class="error" id="re-email"></p>
         </div>
         <div class="field">
           <label for="r-phone">Telefoni</label>
           <input id="r-phone" name="phone" type="tel" autocomplete="tel" required />
+          <p class="error" id="re-phone"></p>
         </div>
         <div class="field">
           <label for="r-city">Qyteti</label>
@@ -54,6 +57,7 @@
             <option>Prishtinë</option><option>Prizren</option><option>Pejë</option>
             <option>Gjakovë</option><option>Mitrovicë</option><option>Tjetër</option>
           </select>
+          <p class="error" id="re-city"></p>
         </div>
         <fieldset>
           <legend class="legend">Si të kontaktojmë?</legend>
@@ -63,21 +67,33 @@
         </fieldset>
         <div class="field">
           <label for="r-pass">Fjalëkalimi (të paktën 8 karaktere)</label>
-          <input id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required />
+          <div class="input-wrap">
+            <input id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required />
+            <button class="toggle-pass" type="button" data-for="r-pass" aria-pressed="false" aria-label="Shfaq fjalëkalimin">Shfaq</button>
+          </div>
+          <p class="error" id="re-pass"></p>
         </div>
         <div class="field">
           <label for="r-confirm">Konfirmo fjalëkalimin</label>
-          <input id="r-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required />
+          <div class="input-wrap">
+            <input id="r-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required />
+            <button class="toggle-pass" type="button" data-for="r-confirm" aria-pressed="false" aria-label="Shfaq konfirmimin">Shfaq</button>
+          </div>
+          <p class="error" id="re-confirm"></p>
         </div>
         <label class="choice" for="r-promo">
           <input id="r-promo" name="promo" type="checkbox" />
           Dëshiroj oferta me email ose SMS
         </label>
-        <label class="choice" for="r-terms">
+        <div>
+          <label class="choice" for="r-terms">
             <input id="r-terms" name="terms" type="checkbox" required />
             Pranoj kushtet e përdorimit
           </label>
+          <p class="error" id="re-terms"></p>
+        </div>
         <button class="btn btn-block" type="submit">Krijo llogarinë</button>
+        <p class="notice" id="register-ok" role="status" hidden></p>
         <p class="form-foot">Ke llogari? <a href="login.html">Hyr</a></p>
       </form>
     </article>

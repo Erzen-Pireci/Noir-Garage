@@ -34,20 +34,26 @@
 
   <section class="band">
     <article class="form-card">
-      <form class="form" id="login-form">
+      <form class="form" id="login-form" novalidate>
         <div class="field">
           <label for="l-email">Email</label>
           <input id="l-email" name="email" type="email" autocomplete="email" required />
+          <p class="error" id="le-email"></p>
         </div>
         <div class="field">
           <label for="l-pass">Fjalëkalimi</label>
-          <input id="l-pass" name="password" type="password" autocomplete="current-password" minlength="8" required />
+          <div class="input-wrap">
+            <input id="l-pass" name="password" type="password" autocomplete="current-password" minlength="8" required />
+            <button class="toggle-pass" type="button" data-for="l-pass" aria-pressed="false" aria-label="Shfaq fjalëkalimin">Shfaq</button>
+          </div>
+          <p class="error" id="le-pass"></p>
         </div>
         <label class="choice" for="l-remember">
           <input id="l-remember" name="remember" type="checkbox" />
           Më mbaj mend në këtë pajisje
         </label>
         <button class="btn btn-block" type="submit">Hyr</button>
+        <p class="notice" id="login-ok" role="status" hidden></p>
         <p class="form-foot">Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
       </form>
     </article>
