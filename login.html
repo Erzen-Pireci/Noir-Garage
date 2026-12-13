@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noir Garage | Hyr</title>
+  <meta name="description" content="Hyr në llogarinë tënde Noir Garage." />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+</head>
+<body data-page="login">
+
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+<header class="site-header">
+  <a class="logo" href="index.html">NOIR<span>GARAGE</span></a>
+  <nav class="top-nav" aria-label="Navigimi kryesor">
+    <a href="index.html">Kreu</a>
+    <a href="services.html">Shërbimet</a>
+    <a href="shop.html">Dyqani</a>
+    <a href="login.html" aria-current="page">Hyr</a>
+    <a href="register.html">Regjistrim</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <p class="eyebrow">Llogaria</p>
+    <h1>Hyr</h1>
+    <p class="lead">Kyçu në llogarinë tënde Noir Garage.</p>
+  </section>
+
+  <section class="band">
+    <article class="form-card">
+      <form class="form" id="login-form">
+        <div class="field">
+          <label for="l-email">Email</label>
+          <input id="l-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="l-pass">Fjalëkalimi</label>
+          <input id="l-pass" name="password" type="password" autocomplete="current-password" minlength="8" required />
+        </div>
+        <label class="choice" for="l-remember">
+          <input id="l-remember" name="remember" type="checkbox" />
+          Më mbaj mend në këtë pajisje
+        </label>
+        <button class="btn btn-block" type="submit">Hyr</button>
+        <p class="form-foot">Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+      </form>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="logo">NOIR<span>GARAGE</span></p>
+      <p class="footer-text">Lokal mobilistik. Tuning, detailing, mekanikë.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="services.html">Shërbimet</a></li>
+      <li><a href="shop.html">Dyqani</a></li>
+    </ul>
+    <ul class="footer-links">
+      <li><a href="login.html">Hyr</a></li>
+      <li><a href="register.html">Regjistrim</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Noir Garage</p>
+</footer>
+
+<nav class="bottom-nav" aria-label="Navigimi i poshtëm">
+  <a href="index.html">Kreu</a>
+  <a href="services.html">Shërbimet</a>
+  <a href="shop.html">Dyqani</a>
+  <a href="login.html" aria-current="page">Hyr</a>
+  <a href="register.html">Regjistrim</a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>
