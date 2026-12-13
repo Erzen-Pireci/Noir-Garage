@@ -1,21 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noir Garage</title>
-    <link rel="stylesheet" href="CSS/style.css">   
-    
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noir Garage | Kreu</title>
+  <meta name="description" content="Noir Garage: tuning, detailing, mekanikë, diagnozë, folje dhe pjesë tuning." />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
-<body>
-    <h1>Test</h1>
-    <h2>Nijazi Push</h2>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
-    <h3>Second push test</h3>
+<body data-page="home">
+
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+<header class="site-header">
+  <a class="logo" href="index.html">NOIR<span>GARAGE</span></a>
+  <nav class="top-nav" aria-label="Navigimi kryesor">
+    <a href="index.html" aria-current="page">Kreu</a>
+    <a href="services.html">Shërbimet</a>
+    <a href="shop.html">Dyqani</a>
+    <a href="login.html">Hyr</a>
+    <a href="register.html">Regjistrim</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- foto e hero-s shkon në CSS (.hero), skedari images/hero.jpg -->
+  <section class="hero">
+    <p class="eyebrow">Lokal mobilistik</p>
+    <h1>Më shumë <em>fuqi.</em> Të njëjtën <em>besueshmëri.</em></h1>
+    <p class="lead">Remap, diagnozë, detailing dhe pjesë performance. Sille makinën, e rregullojmë dhe e montojmë te ne.</p>
+    <div class="hero-actions">
+      <button class="btn" type="button" id="open-services" aria-expanded="false" aria-controls="sherbimet">Shiko shërbimet</button>
+      <a class="btn btn-ghost" href="shop.html">Shiko produktet</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="logo">NOIR<span>GARAGE</span></p>
+      <p class="footer-text">Lokal mobilistik. Tuning, detailing, mekanikë.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="services.html">Shërbimet</a></li>
+      <li><a href="shop.html">Dyqani</a></li>
+    </ul>
+    <ul class="footer-links">
+      <li><a href="login.html">Hyr</a></li>
+      <li><a href="register.html">Regjistrim</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Noir Garage</p>
+</footer>
+
+<nav class="bottom-nav" aria-label="Navigimi i poshtëm">
+  <a href="index.html" aria-current="page">Kreu</a>
+  <a href="services.html">Shërbimet</a>
+  <a href="shop.html">Dyqani</a>
+  <a href="login.html">Hyr</a>
+  <a href="register.html">Regjistrim</a>
+</nav>
+
+<script src="js/main.js"></script>
 </body>
 </html>
