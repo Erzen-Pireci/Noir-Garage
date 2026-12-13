@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Noir Garage | Regjistrim</title>
+  <meta name="description" content="Krijo një llogari Noir Garage." />
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/forms.css" />
+</head>
+<body data-page="register">
+
+<a class="skip-link" href="#main">Kalo te përmbajtja</a>
+
+<header class="site-header">
+  <a class="logo" href="index.html">NOIR<span>GARAGE</span></a>
+  <nav class="top-nav" aria-label="Navigimi kryesor">
+    <a href="index.html">Kreu</a>
+    <a href="services.html">Shërbimet</a>
+    <a href="shop.html">Dyqani</a>
+    <a href="login.html">Hyr</a>
+    <a href="register.html" aria-current="page">Regjistrim</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero">
+    <p class="eyebrow">Llogaria e re</p>
+    <h1>Regjistrohu</h1>
+    <p class="lead">Krijo llogarinë dhe na jep të dhënat e tua të kontaktit.</p>
+  </section>
+
+  <section class="band">
+    <article class="form-card">
+      <form class="form" id="register-form">
+        <div class="field">
+          <label for="r-name">Emri i plotë</label>
+          <input id="r-name" name="name" type="text" autocomplete="name" required />
+        </div>
+        <div class="field">
+          <label for="r-email">Email</label>
+          <input id="r-email" name="email" type="email" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="r-phone">Telefoni</label>
+          <input id="r-phone" name="phone" type="tel" autocomplete="tel" required />
+        </div>
+        <div class="field">
+          <label for="r-city">Qyteti</label>
+          <select id="r-city" name="city" required>
+            <option value="">Zgjedh qytetin</option>
+            <option>Prishtinë</option><option>Prizren</option><option>Pejë</option>
+            <option>Gjakovë</option><option>Mitrovicë</option><option>Tjetër</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend class="legend">Si të kontaktojmë?</legend>
+          <label class="choice" for="k-email"><input id="k-email" type="radio" name="kontakti" value="email" checked /> Email</label>
+          <label class="choice" for="k-sms"><input id="k-sms" type="radio" name="kontakti" value="SMS" /> SMS</label>
+          <label class="choice" for="k-tel"><input id="k-tel" type="radio" name="kontakti" value="telefon" /> Telefon</label>
+        </fieldset>
+        <div class="field">
+          <label for="r-pass">Fjalëkalimi (të paktën 8 karaktere)</label>
+          <input id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required />
+        </div>
+        <div class="field">
+          <label for="r-confirm">Konfirmo fjalëkalimin</label>
+          <input id="r-confirm" name="confirm" type="password" autocomplete="new-password" minlength="8" required />
+        </div>
+        <label class="choice" for="r-promo">
+          <input id="r-promo" name="promo" type="checkbox" />
+          Dëshiroj oferta me email ose SMS
+        </label>
+        <label class="choice" for="r-terms">
+            <input id="r-terms" name="terms" type="checkbox" required />
+            Pranoj kushtet e përdorimit
+          </label>
+        <button class="btn btn-block" type="submit">Krijo llogarinë</button>
+        <p class="form-foot">Ke llogari? <a href="login.html">Hyr</a></p>
+      </form>
+    </article>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <p class="logo">NOIR<span>GARAGE</span></p>
+      <p class="footer-text">Lokal mobilistik. Tuning, detailing, mekanikë.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="services.html">Shërbimet</a></li>
+      <li><a href="shop.html">Dyqani</a></li>
+    </ul>
+    <ul class="footer-links">
+      <li><a href="login.html">Hyr</a></li>
+      <li><a href="register.html">Regjistrim</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Noir Garage</p>
+</footer>
+
+<nav class="bottom-nav" aria-label="Navigimi i poshtëm">
+  <a href="index.html">Kreu</a>
+  <a href="services.html">Shërbimet</a>
+  <a href="shop.html">Dyqani</a>
+  <a href="login.html">Hyr</a>
+  <a href="register.html" aria-current="page">Regjistrim</a>
+</nav>
+
+<script src="js/main.js"></script>
+</body>
+</html>

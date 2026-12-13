@@ -1,4 +1,3 @@
-
 .form-card {
   background: var(--ink);
   padding: 28px;
@@ -18,6 +17,18 @@
 .field label, .legend {
   font-size: 14px;
   color: var(--muted-dark);
+}
+.legend {
+  padding: 0;
+  margin-bottom: 6px;
+}
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 .field input, .field select {
   font: inherit;
