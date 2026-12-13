@@ -37,7 +37,25 @@ function initSlider() {
     if (e.key === 'ArrowRight') goTo(current + 1);
   });
   goTo(0);
-} if (page === 'home') {
+}
+// Dyqani
+function initShop() {
+  const tabs = document.querySelectorAll('.tab');
+  const lists = document.querySelectorAll('.product-list');
+  function showCategory(cat) {
+    lists.forEach((list) => {
+      list.hidden = list.dataset.group !== cat;
+    });
+    tabs.forEach((tab) => {
+      tab.setAttribute('aria-pressed', tab.dataset.cat === cat);
+    });
+  }
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => showCategory(tab.dataset.cat));
+  });
+  showCategory(tabs[0].dataset.cat);
+}
+if (page === 'home') {
   initHome();
   initSlider();
-}
+} if (page === 'shop') initShop();

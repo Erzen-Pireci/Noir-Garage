@@ -260,6 +260,40 @@ section { padding: 72px var(--space); }
   color: var(--muted-dark);
   font-size: 15px;
 }
+.shop .aside-note {
+  background: var(--stone-2);
+  border-left-color: var(--ink);
+}
+.shop .aside-note p { color: var(--muted-light); }
+.shop .aside-note .btn-ghost {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* dyqani*/
+.shop {
+  background: var(--stone);
+  color: var(--ink);
+}
+.shop > .section-head .eyebrow, .shop > .section-head h2 { color: var(--ink); }
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+.tab {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink);
+  padding: 10px 16px;
+  font-size: 15px;
+}
+.tab[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--lime);
+}
+
 /* slider */
 .slider {
   max-width: 640px;
