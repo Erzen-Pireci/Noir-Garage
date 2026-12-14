@@ -45,6 +45,23 @@ fieldset {
   outline: 2px solid var(--lime);
   outline-offset: 0;
 }
+.input-wrap {
+  position: relative;
+  display: flex;
+}
+.input-wrap input { padding-right: 96px; }
+.toggle-pass {
+  position: absolute;
+  right: 4px;
+  top: 4px;
+  bottom: 4px;
+  background: transparent;
+  color: var(--lime);
+  border: 0;
+  font-size: 13px;
+  padding: 0 10px;
+  min-height: 0;
+}
 .choice {
   display: flex;
   align-items: center;
@@ -58,6 +75,16 @@ fieldset {
   height: 20px;
   accent-color: var(--lime);
   margin: 0;
+}
+.error {
+  color: var(--danger);
+  font-size: 13px;
+  margin: 0;
+}
+.notice {
+  border: 1px solid var(--lime);
+  padding: 14px;
+  margin-top: 8px;
 }
 .form-foot {
   color: var(--muted-dark);
